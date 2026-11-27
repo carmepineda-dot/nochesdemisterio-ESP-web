@@ -37,7 +37,7 @@
     box.className = 'cookie';
     box.setAttribute('role', 'dialog');
     box.setAttribute('aria-label', 'Cookies');
-    box.innerHTML = `<p>Usamos cookies de analítica (Google Analytics) para saber cuántas personas visitan la web y mejorarla. Solo se activan si las aceptas. <a href="/cookies/">Más información</a></p>
+    box.innerHTML = `<p>Usamos cookies de analítica (Google Analytics) para saber cuántas personas visitan la web y mejorarla. Solo se activan si las aceptas. <a href="/cookies/">Política de cookies</a></p>
       <div class="cookie-btns"><button type="button" data-c="no">Rechazar</button><button type="button" data-c="si">Aceptar</button></div>`;
     box.addEventListener('click', (e) => {
       const v = e.target.closest('button')?.dataset.c;
