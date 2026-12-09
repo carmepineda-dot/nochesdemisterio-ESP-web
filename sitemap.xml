@@ -3,23 +3,99 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://nochesdemisterio.com/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://nochesdemisterio.com/"/>
     <xhtml:link rel="alternate" hreflang="ca" href="https://nitsdemisteri.cat/"/>
   </url>
-  <url><loc>https://nochesdemisterio.com/preguntas/</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://nochesdemisterio.com/privacidad/</loc><lastmod>2026-11-15</lastmod></url>
+  <url>
+    <loc>https://nochesdemisterio.com/retos/</loc>
+    <lastmod>2026-11-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nochesdemisterio.com/retos/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://nitsdemisteri.cat/reptes/"/>
+  </url>
+  <url>
+    <loc>https://nochesdemisterio.com/preguntas/</loc>
+    <lastmod>2026-11-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nochesdemisterio.com/preguntas/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://nitsdemisteri.cat/preguntes/"/>
+  </url>
+  <url>
+    <loc>https://nochesdemisterio.com/guias/</loc>
+    <lastmod>2026-11-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nochesdemisterio.com/guias/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://nitsdemisteri.cat/guies/"/>
+  </url>
+  <url>
+    <loc>https://nochesdemisterio.com/guias/geometria-primaria/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nochesdemisterio.com/guias/geometria-primaria/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://nitsdemisteri.cat/guies/geometria-primaria/"/>
+  </url>
+  <url>
+    <loc>https://nochesdemisterio.com/guias/fracciones-primaria/</loc>
+    <lastmod>2026-11-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nochesdemisterio.com/guias/fracciones-primaria/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://nitsdemisteri.cat/guies/fraccions-primaria/"/>
+  </url>
+  <url>
+    <loc>https://nochesdemisterio.com/guias/aprender-a-dividir/</loc>
+    <lastmod>2026-11-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nochesdemisterio.com/guias/aprender-a-dividir/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://nitsdemisteri.cat/guies/aprendre-a-dividir/"/>
+  </url>
+  <url>
+    <loc>https://nochesdemisterio.com/guias/tablas-de-multiplicar/</loc>
+    <lastmod>2026-11-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nochesdemisterio.com/guias/tablas-de-multiplicar/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://nitsdemisteri.cat/guies/taules-de-multiplicar/"/>
+  </url>
+  <url>
+    <loc>https://nochesdemisterio.com/guias/aprender-el-reloj/</loc>
+    <lastmod>2026-11-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nochesdemisterio.com/guias/aprender-el-reloj/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://nitsdemisteri.cat/guies/aprendre-el-rellotge/"/>
+  </url>
+  <url>
+    <loc>https://nochesdemisterio.com/guias/ayudar-con-las-mates-en-casa/</loc>
+    <lastmod>2026-11-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nochesdemisterio.com/guias/ayudar-con-las-mates-en-casa/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://nitsdemisteri.cat/guies/ajudar-amb-les-mates-a-casa/"/>
+  </url>
+  <url>
+    <loc>https://nochesdemisterio.com/guias/sumas-y-restas-con-llevadas/</loc>
+    <lastmod>2026-11-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nochesdemisterio.com/guias/sumas-y-restas-con-llevadas/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://nitsdemisteri.cat/guies/sumes-i-restes-amb-portada/"/>
+  </url>
+  <url>
+    <loc>https://nochesdemisterio.com/guias/problemas-de-mates-primaria/</loc>
+    <lastmod>2026-11-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nochesdemisterio.com/guias/problemas-de-mates-primaria/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://nitsdemisteri.cat/guies/problemes-de-mates-primaria/"/>
+  </url>
+  <url>
+    <loc>https://nochesdemisterio.com/guias/refuerzo-mates-primaria/</loc>
+    <lastmod>2026-11-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nochesdemisterio.com/guias/refuerzo-mates-primaria/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://nitsdemisteri.cat/guies/reforc-mates-primaria/"/>
+  </url>
+  <url>
+    <loc>https://nochesdemisterio.com/guias/calculo-mental/</loc>
+    <lastmod>2026-11-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nochesdemisterio.com/guias/calculo-mental/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://nitsdemisteri.cat/guies/calcul-mental/"/>
+  </url>
+  <url>
+    <loc>https://nochesdemisterio.com/privacidad/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nochesdemisterio.com/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://nitsdemisteri.cat/privacitat/"/>
+  </url>
+  <url>
+    <loc>https://nochesdemisterio.com/condiciones/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nochesdemisterio.com/condiciones/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://nitsdemisteri.cat/termes/"/>
+  </url>
   <url><loc>https://nochesdemisterio.com/cookies/</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://nochesdemisterio.com/retos/</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://nochesdemisterio.com/guias/</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://nochesdemisterio.com/guias/tablas-de-multiplicar/</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://nochesdemisterio.com/guias/aprender-el-reloj/</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://nochesdemisterio.com/guias/fracciones-primaria/</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://nochesdemisterio.com/guias/calculo-mental/</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://nochesdemisterio.com/guias/refuerzo-mates-primaria/</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://nochesdemisterio.com/guias/ayudar-con-las-mates-en-casa/</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://nochesdemisterio.com/guias/aprender-a-dividir/</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://nochesdemisterio.com/guias/sumas-y-restas-con-llevadas/</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://nochesdemisterio.com/guias/problemas-de-mates-primaria/</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://nochesdemisterio.com/guias/geometria-primaria/</loc><lastmod>2026-11-15</lastmod></url>
 </urlset>
