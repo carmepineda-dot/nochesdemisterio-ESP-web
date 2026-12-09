@@ -9,25 +9,26 @@
 <link rel="icon" href="/favicon.png" type="image/png">
 <link rel="stylesheet" href="/site.css?v=202611271930">
 <style>
-.lost{text-align:center;padding:60px 20px 40px;max-width:480px;margin:0 auto}
-.owl-scene{position:relative;width:200px;height:200px;margin:0 auto 24px}
-.owl-body{font-size:120px;line-height:1;animation:float 3s ease-in-out infinite}
+html,body{height:100%;margin:0}
+.lost{text-align:center;padding:16px;max-width:500px;margin:0 auto;height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;box-sizing:border-box}
+.owl-scene{position:relative;width:clamp(80px,15vw,160px);height:clamp(70px,12vw,130px);margin:0 auto clamp(4px,1vw,16px)}
+.owl-body{font-size:clamp(48px,10vw,100px);line-height:1;animation:float 3s ease-in-out infinite}
 .stars{position:absolute;top:0;left:0;width:100%;height:100%;pointer-events:none}
-.star{position:absolute;width:4px;height:4px;background:#fbbf24;border-radius:50%;animation:twinkle 2s ease-in-out infinite}
+.star{position:absolute;width:3px;height:3px;background:#fbbf24;border-radius:50%;animation:twinkle 2s ease-in-out infinite}
 .star:nth-child(1){top:10%;left:15%;animation-delay:0s}
 .star:nth-child(2){top:5%;left:75%;animation-delay:0.7s}
 .star:nth-child(3){top:30%;left:90%;animation-delay:1.2s}
 .star:nth-child(4){top:60%;left:5%;animation-delay:0.4s}
 .star:nth-child(5){top:15%;left:50%;animation-delay:1.5s}
 .star:nth-child(6){top:70%;left:80%;animation-delay:0.9s}
-.lost h1{font-size:1.6em;color:#fbbf24;margin:0 0 8px}
-.lost .code{font-size:4em;font-weight:800;color:#374151;margin:0 0 12px;letter-spacing:4px}
-.lost p{color:#94a3b8;margin:4px 0;font-size:1.05em}
-.lost .msg{color:#cbd5e1;font-size:1.1em;margin:16px 0 24px;font-style:italic}
-.lost a.btn{display:inline-block;background:#fbbf24;color:#0d1526;padding:12px 28px;border-radius:12px;text-decoration:none;font-weight:700;font-size:1.05em;margin:8px 6px;transition:transform .15s}
+.lost h1{font-size:clamp(1.1em,3.5vw,1.8em);color:#fbbf24;margin:0 0 clamp(4px,1vw,10px)}
+.lost .code{font-size:clamp(2em,6vw,4em);font-weight:800;color:#374151;margin:0 0 clamp(2px,0.5vw,8px);letter-spacing:4px}
+.lost p{color:#94a3b8;margin:3px 0;font-size:clamp(0.85em,2vw,1.05em)}
+.lost .msg{color:#cbd5e1;font-size:clamp(0.85em,2vw,1.1em);margin:clamp(6px,1.5vw,16px) 0;font-style:italic}
+.lost a.btn{display:inline-block;background:#fbbf24;color:#0d1526;padding:clamp(8px,1.5vw,14px) clamp(18px,3vw,30px);border-radius:12px;text-decoration:none;font-weight:700;font-size:clamp(0.9em,2vw,1.1em);margin:5px 4px;transition:transform .15s}
 .lost a.btn:hover{transform:scale(1.05)}
-.lost .links{margin-top:12px}
-.lost .links a{color:#fbbf24;margin:0 10px;text-decoration:underline}
+.lost .links{margin-top:clamp(6px,1vw,14px)}
+.lost .links a{color:#fbbf24;margin:0 8px;text-decoration:underline;font-size:clamp(0.8em,1.8vw,1em)}
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
 @keyframes twinkle{0%,100%{opacity:.3;transform:scale(.8)}50%{opacity:1;transform:scale(1.2)}}
 </style>
