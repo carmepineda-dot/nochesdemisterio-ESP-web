@@ -98,4 +98,34 @@
     <xhtml:link rel="alternate" hreflang="ca" href="https://nitsdemisteri.cat/termes/"/>
   </url>
   <url><loc>https://nochesdemisterio.com/cookies/</loc><lastmod>2026-12-26</lastmod></url>
+  <url>
+    <loc>https://nochesdemisterio.com/guias/valor-posicional/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nochesdemisterio.com/guias/valor-posicional/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://nitsdemisteri.cat/guies/valor-posicional/"/>
+  </url>
+  <url>
+    <loc>https://nochesdemisterio.com/guias/juegos-mates-sin-pantalla/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nochesdemisterio.com/guias/juegos-mates-sin-pantalla/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://nitsdemisteri.cat/guies/jocs-mates-sense-pantalla/"/>
+  </url>
+  <url>
+    <loc>https://nochesdemisterio.com/guias/simetria-primaria/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nochesdemisterio.com/guias/simetria-primaria/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://nitsdemisteri.cat/guies/simetria-primaria/"/>
+  </url>
+  <url>
+    <loc>https://nochesdemisterio.com/guias/monedas-euros-primaria/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nochesdemisterio.com/guias/monedas-euros-primaria/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://nitsdemisteri.cat/guies/monedes-euros-primaria/"/>
+  </url>
+  <url>
+    <loc>https://nochesdemisterio.com/guias/series-numericas/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nochesdemisterio.com/guias/series-numericas/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://nitsdemisteri.cat/guies/series-numeriques/"/>
+  </url>
 </urlset>
